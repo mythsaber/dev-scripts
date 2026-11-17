@@ -1,6 +1,10 @@
 #!/bin/bash
 set -euo pipefail
 
+# ===== 在这里配置工具目录 =====
+FFMPEG_BIN="/home/software/avtools/ffmpeg-N-121938-g2456a39581-linux64-gpl/bin"
+export PATH="${FFMPEG_BIN}:${PATH}"
+
 # ===== 在这里填写要监听的 URL =====
 urls=(
     "srt://192.165.56.81:8001"
